@@ -1,10 +1,13 @@
-# TLX GDPA Megakernel
+# GDPA Megakernel
 
-Triton TLX generalized dot product attention megakernel for Blackwell.
+This directory contains the Triton TLX implementation and an optional
+[CuTe DSL fused forward with Split-Q](CUTEDSL.md) for Blackwell.
 
 ## Layout
 
 - `src/` - TLX kernel implementation and local helper modules
+- [`src/cutedsl/`](src/cutedsl/) - two-head BF16 forward and sample scheduling
+- [`benchmarks/benchmark_forward.py`](benchmarks/benchmark_forward.py) - CUDA Graph timing and numerical checks
 - `tests/` - GPU correctness tests
 
 ## Run
